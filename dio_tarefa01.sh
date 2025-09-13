@@ -26,9 +26,9 @@ sudo useradd -m -d /home/rogerio -p $(openssl passwd -1 $SENHA) -s /bin/bash -g 
 
 echo "Dando permissões aos Usuarios aos Diretorios"
 sudo chmod -vfR 777 /publico
-sudo chown -vfR :GRP_ADM  /adm
-sudo chown -vfR :GRP_VEN /ven
-sudo chown -vfR :GRP_SEC /sec
+sudo chown -vfR root:GRP_ADM /adm
+sudo chown -vfR root:GRP_VEN /ven
+sudo chown -vfR root:GRP_SEC /sec
 
 
 
